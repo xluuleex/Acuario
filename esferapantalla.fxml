@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="460.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.sistema.Controllers.controllerEsfera">
+   <children>
+      <Label alignment="CENTER" prefHeight="80.0" prefWidth="634.0" text="ESFERA">
+         <font>
+            <Font size="43.0" />
+         </font>
+      </Label>
+      <AnchorPane prefHeight="130.0" prefWidth="600.0">
+         <children>
+            <TextField fx:id="text" layoutX="26.0" prefHeight="25.0" prefWidth="414.0" promptText="Ingrese el radio..." />
+            <Button layoutX="36.0" layoutY="40.0" mnemonicParsing="false" onAction="#onCalcularButton" prefHeight="25.0" prefWidth="391.0" text="Calcular" />
+            <Label fx:id="labelArea" layoutX="19.0" layoutY="85.0" text="Área: -" />
+            <Label fx:id="labelVolumen" layoutX="18.0" layoutY="102.0" text="Volumen: -" />
+            <Label fx:id="labelLitros" layoutX="18.0" layoutY="119.0" text="Litros:-" />
+         </children>
+      </AnchorPane>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0">
+         <children>
+            <Button layoutX="35.0" layoutY="96.0" mnemonicParsing="false" onAction="#onAgregarPezButton" prefHeight="25.0" prefWidth="391.0" text="Agregar Pez" />
+         </children></AnchorPane>
+   </children>
+</VBox>

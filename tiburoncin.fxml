@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Arc?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Ellipse?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.shape.Polygon?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="396.0" prefWidth="527.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Ellipse fill="DODGERBLUE" layoutX="233.0" layoutY="145.0" radiusX="98.0" radiusY="46.0" stroke="DODGERBLUE" strokeType="INSIDE" />
+      <Polygon fill="DODGERBLUE" layoutX="335.0" layoutY="-4.0" points="46.0, 202.0, 53.0, 87.0, -92.0, 153.0" stroke="TRANSPARENT" strokeType="INSIDE" />
+      <Circle layoutX="207.0" layoutY="135.0" radius="6.0" stroke="BLACK" strokeType="INSIDE" />
+      <Line endX="4.0" endY="17.0" layoutX="202.0" layoutY="151.0" startX="-31.0" startY="27.0" />
+      <Polygon fill="#fcfcfc" layoutX="369.0" layoutY="148.0" points="13.0, 50.0, 19.0, -64.0, -23.0, -9.0" stroke="WHITE" strokeType="INSIDE" />
+      <Arc fill="DODGERBLUE" layoutX="249.0" layoutY="184.0" length="270.0" radiusX="17.0" radiusY="16.0" startAngle="45.0" stroke="WHITE" strokeType="INSIDE" type="ROUND" />
+      <Polygon fill="DODGERBLUE" layoutX="249.0" layoutY="69.0" points="-44.0, 40.0, 46.0, 48.0, 64.0, -10.0" stroke="DODGERBLUE" strokeType="INSIDE" />
+      <Circle layoutX="146.0" layoutY="155.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+   </children>
+</AnchorPane>

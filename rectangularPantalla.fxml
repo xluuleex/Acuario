@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="422.0" prefWidth="459.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.sistema.Controllers.controllerRectangular">
+   <children>
+      <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="50.0" prefWidth="600.0" text="RECTANGULAR">
+         <font>
+            <Font size="34.0" />
+         </font>
+      </Label>
+      <AnchorPane prefHeight="213.0" prefWidth="459.0">
+         <children>
+            <TextField fx:id="txtLargo" layoutX="23.0" layoutY="11.0" prefHeight="25.0" prefWidth="415.0" promptText="Largo" />
+            <TextField fx:id="txtAlto" layoutX="23.0" layoutY="42.0" prefHeight="25.0" prefWidth="415.0" promptText="Alto" />
+            <TextField fx:id="txtAncho" layoutX="23.0" layoutY="75.0" prefHeight="25.0" prefWidth="415.0" promptText="Ancho" />
+            <Button layoutX="42.0" layoutY="112.0" mnemonicParsing="false" onAction="#onCalcularButton" prefHeight="25.0" prefWidth="375.0" text="Calcular " />
+            <Label fx:id="labelArea" layoutX="12.0" layoutY="153.0" text="Area:-" />
+            <Label fx:id="labelVolumen" layoutX="15.0" layoutY="187.0" text="Volumen:-" />
+            <Label fx:id="labelLitros" layoutX="12.0" layoutY="170.0" text="Litros:-" />
+         </children>
+      </AnchorPane>
+      <AnchorPane prefHeight="138.0" prefWidth="459.0">
+         <children>
+            <Button layoutX="42.0" layoutY="57.0" mnemonicParsing="false" onAction="#onAgregarPezButton" prefHeight="25.0" prefWidth="375.0" text="Agregar Pez" />
+         </children></AnchorPane>
+   </children>
+</VBox>
